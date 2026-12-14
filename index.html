@@ -4,97 +4,156 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SOPHIA: The Hidden Books &middot; Sherry Allen</title>
-<meta name="description" content="SOPHIA: The Hidden Books. A five-volume retelling drawn from the Pistis Sophia, by Sherry Allen.">
+<meta name="description" content="SOPHIA: The Hidden Books, and Songs of the Apocrypha. Five volumes and a twelve-track song cycle drawn from the Pistis Sophia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="hero">
-  <p class="eyebrow">S H E R R Y &nbsp; A L L E N</p>
-  <h1>SOPHIA</h1>
-  <p class="sub">The Hidden Books</p>
-  <div class="rule"><span></span><i></i><span></span></div>
-  <p class="lede">Five volumes drawn from the Pistis Sophia, the Gnostic text that
-  tells what happened to Wisdom after she fell.</p>
-</header>
+<div class="hero">
+  <div class="hero-img" role="img" aria-label="Sophia walking the green cliffs above the city of light"></div>
+  <div class="hero-veil"></div>
+  <div class="hero-inner">
+    <p class="eyebrow">Sherry Allen</p>
+    <h1>SOPHIA</h1>
+    <p class="sub">The Hidden Books</p>
+    <div class="orn"><span></span><i></i><span></span></div>
+    <p class="lede">Five volumes and a song cycle, drawn from the Pistis Sophia &mdash;
+    the Coptic book that tells what happened to Wisdom after she fell.</p>
+
+    <button id="playbtn" class="player" aria-label="Play a piece of The Light Below">
+      <svg viewBox="0 0 24 24" class="ico play"><path d="M8 5v14l11-7z"/></svg>
+      <svg viewBox="0 0 24 24" class="ico pause"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+      <span class="ptext">Hear <em>The Light Below</em></span>
+    </button>
+    <audio id="track" preload="none" src="audio/sample_the_light_below.mp3"></audio>
+  </div>
+  <div class="scrollcue" aria-hidden="true"></div>
+</div>
 
 <main>
 
-<section class="books">
-  <h2>The Five Books</h2>
+<section id="books">
+  <p class="kicker">The Books</p>
+  <h2>Five Volumes</h2>
+  <div class="shelf">
 
-  <article class="book">
-    <div class="num">I</div>
-    <div class="info">
-      <h3>SOPHIA: The Hidden Books, Book One</h3>
-      <p>Where the fall begins. Sophia leaves the thirteenth aeon and the light goes out of her.</p>
-      <p class="meta">Paperback &amp; Kindle &middot; 141 pages &middot; published 22 July 2026</p>
-      <a class="buy" href="https://www.amazon.com/dp/B0H9ZFL3SB">Read on Amazon</a>
-    </div>
-  </article>
+    <article class="vol">
+      <a href="https://www.amazon.com/dp/B0H9ZFL3SB"><img src="covers/B0H9ZFL3SB.jpg" alt="SOPHIA Book One"></a>
+      <div class="voltext">
+        <h3>Book One</h3>
+        <p>Where the fall begins. She leaves the thirteenth aeon and the light goes out of her.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B0H9ZFL3SB">Read it</a>
+      </div>
+    </article>
 
-  <article class="book">
-    <div class="num">II</div>
-    <div class="info">
-      <h3>SOPHIA: The Hidden Books, Book Two</h3>
-      <p>The descent deepens. She cries out, and the cry is counted.</p>
-      <p class="meta">Paperback &amp; Kindle &middot; 109 pages &middot; published 28 July 2026</p>
-      <a class="buy" href="https://www.amazon.com/dp/B0HC2826S1">Read on Amazon</a>
-    </div>
-  </article>
+    <article class="vol">
+      <a href="https://www.amazon.com/dp/B0HC2826S1"><img src="covers/B0HC2826S1.jpg" alt="SOPHIA Book Two"></a>
+      <div class="voltext">
+        <h3>Book Two</h3>
+        <p>The descent deepens. She cries out, and the cry is counted.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B0HC2826S1">Read it</a>
+      </div>
+    </article>
 
-  <article class="book">
-    <div class="num">III</div>
-    <div class="info">
-      <h3>SOPHIA: The Hidden Books, Book Three</h3>
-      <p>The repentances. Thirteen songs sung upward out of chaos.</p>
-      <p class="meta">Paperback &amp; Kindle &middot; 105 pages &middot; published 4 August 2026</p>
-      <a class="buy" href="https://www.amazon.com/dp/B0HF8G4H4L">Read on Amazon</a>
-    </div>
-  </article>
+    <article class="vol">
+      <a href="https://www.amazon.com/dp/B0HF8G4H4L"><img src="covers/B0HF8G4H4L.jpg" alt="SOPHIA Book Three"></a>
+      <div class="voltext">
+        <h3>Book Three</h3>
+        <p>The repentances. Thirteen songs sung upward out of chaos.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B0HF8G4H4L">Read it</a>
+      </div>
+    </article>
 
-  <article class="book">
-    <div class="num">IV</div>
-    <div class="info">
-      <h3>SOPHIA: The Hidden Books, Book Four &mdash; Thunder</h3>
-      <p>The voice that contradicts itself on purpose. I am the first and the last.</p>
-      <p class="meta">Paperback &amp; Kindle &middot; 107 pages &middot; published 6 August 2026</p>
-      <a class="buy" href="https://www.amazon.com/dp/B0HD6CN53S">Read on Amazon</a>
-    </div>
-  </article>
+    <article class="vol">
+      <a href="https://www.amazon.com/dp/B0HD6CN53S"><img src="covers/B0HD6CN53S.jpg" alt="SOPHIA Book Four, Thunder"></a>
+      <div class="voltext">
+        <h3>Book Four &mdash; Thunder</h3>
+        <p>The voice that contradicts itself on purpose. I am the first and the last.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B0HD6CN53S">Read it</a>
+      </div>
+    </article>
 
-  <article class="book">
-    <div class="num">V</div>
-    <div class="info">
-      <h3>SOPHIA: The Hidden Books, Book Five &mdash; The Fullness</h3>
-      <p>The ascent. What she is given back, and what she does not get back.</p>
-      <p class="meta">Paperback &amp; Kindle &middot; 110 pages &middot; published 9 August 2026</p>
-      <a class="buy" href="https://www.amazon.com/dp/B0HDKSK697">Read on Amazon</a>
-    </div>
-  </article>
+    <article class="vol">
+      <a href="https://www.amazon.com/dp/B0HDKSK697"><img src="covers/B0HDKSK697.jpg" alt="SOPHIA Book Five, The Fullness"></a>
+      <div class="voltext">
+        <h3>Book Five &mdash; The Fullness</h3>
+        <p>The ascent. What she is given back, and what she does not get back.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B0HDKSK697">Read it</a>
+      </div>
+    </article>
+
+  </div>
 </section>
 
-<section class="aside">
-  <h2>Where this comes from</h2>
-  <p>The Pistis Sophia is a Coptic manuscript, bound in the Askew Codex and held in the
-  British Library. It is not a lost book. It has simply been left to the specialists for
-  two hundred years, read in translations that keep the reader at arm's length.</p>
-  <p>These books stay with her. The falling, the long dark, the thirteen repentances,
-  and the return that is not quite a homecoming.</p>
+<section id="album" class="band">
+  <p class="kicker">The Album</p>
+  <h2>Songs of the Apocrypha</h2>
+  <div class="albumwrap">
+    <img class="cover" src="album-cover.jpg" alt="Songs of the Apocrypha: Sophia">
+    <div class="albuminfo">
+      <p class="meta">Apocrypha &amp; Octopuses &middot; twelve tracks &middot; fifty-four minutes</p>
+      <p>The complete Pistis Sophia song cycle. One voice across the whole record.
+      Fall, predation, lament, recognition, rescue, forgetting, and the room that stays.</p>
+      <p class="buyrow">
+        <a class="btn solid" href="https://distrokid.com/hyperfollow/apocryphaandoctopuses/songs-of-the-apocrypha-sophia">Get the album</a>
+        <a class="btn" href="https://www.amazon.com/gp/product/B0HRLZKCSP">Buy on Amazon</a>
+      </p>
+      <ol class="tracks">
+        <li>The Light Below</li><li>Lion-Faced</li><li>Far-Off Dwelling</li>
+        <li>Thirteen Times</li><li>In Two Keys</li><li>Late</li>
+        <li>Counterfeit Spirit</li><li>The Cup of Forgetting</li><li>Still on the Stair</li>
+        <li>Ask Me Again</li><li>Light You Never Earned</li><li>Not Singing Alone</li>
+      </ol>
+    </div>
+  </div>
 </section>
 
-<section class="aside">
-  <h2>Apocrypha &amp; Octopuses</h2>
-  <p>Readings from the Gospel of Thomas and the Pistis Sophia, one at a time, read aloud.</p>
-  <p><a class="buy ghost" href="https://www.youtube.com/@apocryphaandoctopuses">Listen on YouTube</a></p>
+<section id="source">
+  <p class="kicker">The Source</p>
+  <h2>Where This Comes From</h2>
+  <p class="prose">The Pistis Sophia is a Coptic manuscript bound in the Askew Codex and held
+  in the British Library. It is not a lost book. It has simply been left to the specialists
+  for two hundred years, read in translations that keep the reader at arm's length.</p>
+  <p class="prose">These books stay with her. The falling, the long dark, the thirteen
+  repentances, and the return that is not quite a homecoming.</p>
+</section>
+
+<section id="coloring" class="band">
+  <p class="kicker">Coming</p>
+  <h2>The Coloring Books</h2>
+  <p class="prose center">Five volumes of line art drawn from the same text.</p>
+</section>
+
+<section id="daily">
+  <p class="kicker">Every Morning</p>
+  <h2>A Reading, Read Aloud</h2>
+  <p class="prose center">One saying from the Gospel of Thomas, or a chapter of the
+  Pistis Sophia, read aloud and sent each morning. Free.</p>
+  <p class="prose center soon">Sign-up opening shortly.</p>
+  <p class="prose center">
+    <a class="btn" href="https://www.youtube.com/@apocryphaandoctopuses">Apocrypha &amp; Octopuses on YouTube</a>
+  </p>
 </section>
 
 </main>
 
 <footer>
-  <div class="rule"><span></span><i></i><span></span></div>
-  <p>&copy; 2026 Sherry Allen. All rights reserved.</p>
+  <div class="orn dark"><span></span><i></i><span></span></div>
+  <p>&copy; 2026 Sherry Allen &middot; All rights reserved</p>
 </footer>
 
+<script>
+(function(){
+  var b=document.getElementById('playbtn'), a=document.getElementById('track');
+  b.addEventListener('click', function(){
+    if(a.paused){ a.play(); b.classList.add('on'); }
+    else { a.pause(); b.classList.remove('on'); }
+  });
+  a.addEventListener('ended', function(){ b.classList.remove('on'); });
+})();
+</script>
 </body>
 </html>
