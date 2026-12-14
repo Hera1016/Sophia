@@ -289,3 +289,6 @@ body.reading{background:#0d0c10}
              0 0 70px rgba(230,191,114,.6),
              0 28px 66px rgba(0,0,0,.85) !important;
 }
+
+.albumblurb{text-align:center !important; margin-left:auto !important; margin-right:auto !important}
+.tracklist li{display:block}
