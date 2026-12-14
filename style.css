@@ -155,3 +155,28 @@ footer{text-align:center; padding:3rem 1rem 3.5rem; color:var(--dim);
 
 .price{margin:0 0 .6rem !important; font-family:'Jost',sans-serif; font-size:.78rem;
   letter-spacing:.11em; color:var(--gold) !important; text-transform:uppercase}
+
+/* ---------- reading page ---------- */
+body.reading{background:#0d0c10}
+.chapter{max-width:34rem; margin:0 auto; padding:7rem 1.5rem 3rem}
+.chapter .kicker{margin-bottom:.8rem}
+.chapter h1{font-size:clamp(2.1rem,7vw,3rem); font-weight:300; text-align:center;
+  letter-spacing:.04em; margin:0; color:#fff; text-shadow:none; text-indent:0}
+.chaptersub{text-align:center; font-style:italic; color:var(--gold2);
+  font-size:1.3rem; margin:.3rem 0 0}
+.chapter p{color:#ddd7cb; margin:0 0 1.15rem; font-size:1.12rem; line-height:1.85}
+.chapter p:first-of-type::first-letter{float:left; font-size:3.3rem; line-height:.9;
+  padding:.1rem .5rem 0 0; color:var(--gold)}
+.endcap{text-align:center; max-width:34rem; margin:0 auto; padding:1rem 1.5rem 4rem}
+.endcap h2{margin:.4rem 0 .6rem}
+.endcap p{color:var(--dim)}
+.endcover{width:140px; margin:1.4rem auto .6rem; display:block;
+  box-shadow:0 14px 34px rgba(0,0,0,.7)}
+.buyrow2{display:flex; gap:.7rem; justify-content:center; flex-wrap:wrap; margin:1.2rem 0}
+.alsoline{margin-top:2.2rem; font-family:'Jost',sans-serif; font-size:.7rem;
+  letter-spacing:.3em; text-transform:uppercase; color:var(--gold)}
+/* sample CTA on the homepage */
+.samplebar{max-width:46rem; margin:0 auto; text-align:center;
+  border:1px solid var(--line); padding:2rem 1.5rem; background:rgba(230,191,114,.045)}
+.samplebar h3{margin:0 0 .5rem; font-weight:400; font-size:1.45rem; color:#fff}
+.samplebar p{margin:0 0 1.3rem; color:var(--dim)}
