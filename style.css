@@ -221,3 +221,11 @@ body.reading{background:#0d0c10}
 .platenote{margin-top:1.8rem; font-family:'Jost',sans-serif; font-size:.7rem;
   letter-spacing:.26em; text-transform:uppercase; color:var(--gold)}
 @media(max-width:560px){ .plate{flex:0 1 142px} .platenum{font-size:2rem} }
+
+/* listener quotes */
+.quotes{display:grid; gap:.9rem; margin:0 0 1.6rem}
+.quotes blockquote{margin:0; padding:1rem 1.2rem; border-left:2px solid var(--gold);
+  background:rgba(230,191,114,.05)}
+.quotes p{margin:0 0 .5rem; color:#ddd6ca; font-style:italic; font-size:1.02rem; line-height:1.6}
+.quotes cite{font-family:'Jost',sans-serif; font-style:normal; font-size:.68rem;
+  letter-spacing:.16em; text-transform:uppercase; color:var(--gold)}
