@@ -292,3 +292,11 @@ body.reading{background:#0d0c10}
 
 .albumblurb{text-align:center !important; margin-left:auto !important; margin-right:auto !important}
 .tracklist li{display:block}
+
+/* flowing one-line track list */
+.trackflow{max-width:30rem; margin:0 auto 2.2rem; text-align:center;
+  color:#ddd6ca; font-size:1.04rem; line-height:2}
+.trk{white-space:nowrap}
+.trk b{color:var(--gold); font-weight:400}
+.trk:not(:last-child)::after{content:" \2726 "; color:rgba(230,191,114,.55);
+  font-size:.78em; padding:0 .3rem}
