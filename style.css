@@ -294,9 +294,8 @@ body.reading{background:#0d0c10}
 .tracklist li{display:block}
 
 /* flowing one-line track list */
-.trackflow{max-width:30rem; margin:0 auto 2.2rem; text-align:center;
-  color:#ddd6ca; font-size:1.04rem; line-height:2}
-.trk{white-space:nowrap}
+
+
 .trk b{color:var(--gold); font-weight:400}
 .trk:not(:last-child)::after{content:" \2726 "; color:rgba(230,191,114,.55);
   font-size:.78em; padding:0 .3rem}
@@ -310,3 +309,18 @@ body.reading{background:#0d0c10}
 
 .samplelabel{margin:18px 0 8px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:#d4af37;}
 .samplebar audio{width:100%;max-width:520px;border-radius:999px;outline:1px solid rgba(212,175,55,.45);background:#111;}
+
+.albumgrid{display:flex;gap:46px;align-items:center;justify-content:center;flex-wrap:wrap;max-width:1000px;margin:0 auto;text-align:left;}
+.albumgrid .albumart{flex:0 0 auto;}
+.albumgrid .albuminfo{flex:1 1 360px;min-width:300px;max-width:440px;}
+.albumgrid .albumsub{margin:0 0 10px;text-align:left;}
+.albumgrid .albumblurb{margin:0 0 20px;text-align:left;}
+ol.tracklist{list-style:none;margin:0;padding:0;columns:1;}
+ol.tracklist li{padding:5px 0;border-bottom:1px solid rgba(212,175,55,.16);font-size:1rem;letter-spacing:.01em;}
+ol.tracklist li:last-child{border-bottom:none;}
+ol.tracklist li b{display:inline-block;min-width:28px;color:#d4af37;font-weight:600;}
+@media (max-width:820px){
+  .albumgrid{gap:26px;}
+  .albumgrid .albuminfo{max-width:100%;}
+  .albumgrid .albumsub,.albumgrid .albumblurb{text-align:center;}
+}
