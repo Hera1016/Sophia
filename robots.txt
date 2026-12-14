@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hera1016.github.io/Sophia/sitemap.xml
