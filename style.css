@@ -304,3 +304,6 @@ body.reading{background:#0d0c10}
 .iconbtn.allstores:hover{background:var(--gold); border-color:var(--gold); color:#141217}
 .storesnote{margin:1.1rem auto 0; max-width:28rem; text-align:center; color:var(--dim);
   font-size:.94rem; font-style:italic}
+
+#album .cathead{margin-bottom:1.8rem}
+.albumsub{margin:0 auto 1.4rem; max-width:30rem}
