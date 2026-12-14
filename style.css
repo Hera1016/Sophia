@@ -233,3 +233,17 @@ body.reading{background:#0d0c10}
 .quotes p{margin:0 0 .5rem; color:#ddd6ca; font-style:italic; font-size:1.02rem; line-height:1.6}
 .quotes cite{font-family:'Jost',sans-serif; font-style:normal; font-size:.68rem;
   letter-spacing:.16em; text-transform:uppercase; color:var(--gold)}
+
+/* ---------- centred album block ---------- */
+.albumcenter{max-width:34rem; margin:0 auto; text-align:center}
+.albumcenter .cover{width:270px; height:270px; margin:0 auto 1.6rem; display:block}
+.albumblurb{color:#cdc6ba; margin:0 auto 2rem; max-width:30rem}
+.tracklist{list-style:none; counter-reset:t; padding:0; margin:0 auto 2.2rem;
+  max-width:23rem; text-align:left}
+.tracklist li{counter-increment:t; position:relative; padding:.46rem 0 .46rem 2.3rem;
+  border-bottom:1px solid rgba(230,191,114,.12); color:#ddd6ca; font-size:1.02rem}
+.tracklist li:last-child{border-bottom:none}
+.tracklist li::before{content:counter(t,decimal-leading-zero); position:absolute; left:0;
+  color:var(--gold); font-family:'Jost',sans-serif; font-size:.72rem; letter-spacing:.1em;
+  top:.78rem}
+.iconrow.center{justify-content:center}
