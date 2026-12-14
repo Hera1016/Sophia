@@ -142,3 +142,13 @@ footer{text-align:center; padding:3rem 1rem 3.5rem; color:var(--dim);
   .buyrow{justify-content:center}
   .tracks{columns:1; display:inline-block; text-align:left}
 }
+
+/* icon buttons */
+.iconrow{display:flex; gap:.8rem; flex-wrap:wrap; margin-bottom:1.5rem}
+.iconbtn{display:inline-flex; align-items:center; gap:.55rem; text-decoration:none;
+  border:1px solid var(--line); padding:.6rem 1.2rem; border-radius:999px;
+  font-family:'Jost',sans-serif; font-size:.74rem; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--text); transition:.25s}
+.iconbtn svg{width:21px; height:21px; fill:currentColor; flex:0 0 auto}
+.iconbtn.spotify:hover{background:#1DB954; border-color:#1DB954; color:#07130b}
+.iconbtn.amazon:hover{background:#FF9900; border-color:#FF9900; color:#1a1205}
