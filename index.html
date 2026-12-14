@@ -4,16 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SOPHIA: The Hidden Books &middot; Sherry Allen</title>
-<meta name="description" content="SOPHIA: The Hidden Books, and Songs of the Apocrypha. Five volumes and a twelve-track song cycle drawn from the Pistis Sophia.">
+<meta name="description" content="SOPHIA: The Hidden Books, Songs of the Apocrypha, coloring books and daily readings from the Pistis Sophia.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="hero">
-  <div class="hero-img" role="img" aria-label="Sophia walking the green cliffs above the city of light"></div>
+<nav id="nav">
+  <a class="brand" href="#top">SOPHIA</a>
+  <div class="links">
+    <a href="#books">Books</a>
+    <a href="#album">Album</a>
+    <a href="#coloring">Coloring</a>
+    <a href="#daily">Daily Readings</a>
+    <a href="#listen">Listen</a>
+  </div>
+</nav>
+
+<header id="top" class="hero">
+  <div class="hero-img"></div>
   <div class="hero-veil"></div>
   <div class="hero-inner">
     <p class="eyebrow">Sherry Allen</p>
@@ -26,81 +37,71 @@
     <button id="playbtn" class="player" aria-label="Play a piece of The Light Below">
       <svg viewBox="0 0 24 24" class="ico play"><path d="M8 5v14l11-7z"/></svg>
       <svg viewBox="0 0 24 24" class="ico pause"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
-      <span class="ptext">Hear <em>The Light Below</em></span>
+      <span>Hear <em>The Light Below</em></span>
     </button>
     <audio id="track" preload="none" src="audio/sample_the_light_below.mp3"></audio>
   </div>
-  <div class="scrollcue" aria-hidden="true"></div>
-</div>
+</header>
 
 <main>
 
-<section id="books">
-  <p class="kicker">The Books</p>
-  <h2>Five Volumes</h2>
+<!-- BOOKS -->
+<section id="books" class="cat">
+  <div class="cathead">
+    <p class="kicker">One &middot; The Books</p>
+    <h2>Five Volumes</h2>
+    <p class="catsub">The whole descent and the whole climb back, in five parts.</p>
+  </div>
   <div class="shelf">
-
-    <article class="vol">
-      <a href="https://www.amazon.com/dp/B0H9ZFL3SB"><img src="covers/B0H9ZFL3SB.jpg" alt="SOPHIA Book One"></a>
-      <div class="voltext">
-        <h3>Book One</h3>
-        <p>Where the fall begins. She leaves the thirteenth aeon and the light goes out of her.</p>
-        <a class="btn" href="https://www.amazon.com/dp/B0H9ZFL3SB">Read it</a>
-      </div>
-    </article>
-
-    <article class="vol">
-      <a href="https://www.amazon.com/dp/B0HC2826S1"><img src="covers/B0HC2826S1.jpg" alt="SOPHIA Book Two"></a>
-      <div class="voltext">
-        <h3>Book Two</h3>
-        <p>The descent deepens. She cries out, and the cry is counted.</p>
-        <a class="btn" href="https://www.amazon.com/dp/B0HC2826S1">Read it</a>
-      </div>
-    </article>
-
-    <article class="vol">
-      <a href="https://www.amazon.com/dp/B0HF8G4H4L"><img src="covers/B0HF8G4H4L.jpg" alt="SOPHIA Book Three"></a>
-      <div class="voltext">
-        <h3>Book Three</h3>
-        <p>The repentances. Thirteen songs sung upward out of chaos.</p>
-        <a class="btn" href="https://www.amazon.com/dp/B0HF8G4H4L">Read it</a>
-      </div>
-    </article>
-
-    <article class="vol">
-      <a href="https://www.amazon.com/dp/B0HD6CN53S"><img src="covers/B0HD6CN53S.jpg" alt="SOPHIA Book Four, Thunder"></a>
-      <div class="voltext">
-        <h3>Book Four &mdash; Thunder</h3>
-        <p>The voice that contradicts itself on purpose. I am the first and the last.</p>
-        <a class="btn" href="https://www.amazon.com/dp/B0HD6CN53S">Read it</a>
-      </div>
-    </article>
-
-    <article class="vol">
-      <a href="https://www.amazon.com/dp/B0HDKSK697"><img src="covers/B0HDKSK697.jpg" alt="SOPHIA Book Five, The Fullness"></a>
-      <div class="voltext">
-        <h3>Book Five &mdash; The Fullness</h3>
-        <p>The ascent. What she is given back, and what she does not get back.</p>
-        <a class="btn" href="https://www.amazon.com/dp/B0HDKSK697">Read it</a>
-      </div>
-    </article>
-
+    <a class="vol" href="https://www.amazon.com/dp/B0H9ZFL3SB">
+      <img src="covers/B0H9ZFL3SB.jpg" alt="SOPHIA Book One">
+      <h3>Book One</h3>
+      <p>She leaves the thirteenth aeon and the light goes out of her.</p>
+      <span class="go">Read it &rarr;</span>
+    </a>
+    <a class="vol" href="https://www.amazon.com/dp/B0HC2826S1">
+      <img src="covers/B0HC2826S1.jpg" alt="SOPHIA Book Two">
+      <h3>Book Two</h3>
+      <p>The descent deepens. She cries out, and the cry is counted.</p>
+      <span class="go">Read it &rarr;</span>
+    </a>
+    <a class="vol" href="https://www.amazon.com/dp/B0HF8G4H4L">
+      <img src="covers/B0HF8G4H4L.jpg" alt="SOPHIA Book Three">
+      <h3>Book Three</h3>
+      <p>The repentances. Thirteen songs sung upward out of chaos.</p>
+      <span class="go">Read it &rarr;</span>
+    </a>
+    <a class="vol" href="https://www.amazon.com/dp/B0HD6CN53S">
+      <img src="covers/B0HD6CN53S.jpg" alt="SOPHIA Book Four, Thunder">
+      <h3>Book Four &mdash; Thunder</h3>
+      <p>The voice that contradicts itself on purpose.</p>
+      <span class="go">Read it &rarr;</span>
+    </a>
+    <a class="vol" href="https://www.amazon.com/dp/B0HDKSK697">
+      <img src="covers/B0HDKSK697.jpg" alt="SOPHIA Book Five, The Fullness">
+      <h3>Book Five &mdash; The Fullness</h3>
+      <p>What she is given back, and what she does not get back.</p>
+      <span class="go">Read it &rarr;</span>
+    </a>
   </div>
 </section>
 
-<section id="album" class="band">
-  <p class="kicker">The Album</p>
-  <h2>Songs of the Apocrypha</h2>
+<!-- ALBUM -->
+<section id="album" class="cat alt">
+  <div class="cathead">
+    <p class="kicker">Two &middot; The Album</p>
+    <h2>Songs of the Apocrypha</h2>
+    <p class="catsub">Twelve tracks &middot; fifty-four minutes &middot; one voice across the whole record</p>
+  </div>
   <div class="albumwrap">
     <img class="cover" src="album-cover.jpg" alt="Songs of the Apocrypha: Sophia">
     <div class="albuminfo">
-      <p class="meta">Apocrypha &amp; Octopuses &middot; twelve tracks &middot; fifty-four minutes</p>
-      <p>The complete Pistis Sophia song cycle. One voice across the whole record.
-      Fall, predation, lament, recognition, rescue, forgetting, and the room that stays.</p>
-      <p class="buyrow">
+      <p>The complete Pistis Sophia song cycle. Fall, predation, lament, recognition,
+      rescue, forgetting, and the room that stays.</p>
+      <div class="buyrow">
         <a class="btn solid" href="https://distrokid.com/hyperfollow/apocryphaandoctopuses/songs-of-the-apocrypha-sophia">Get the album</a>
         <a class="btn" href="https://www.amazon.com/gp/product/B0HRLZKCSP">Buy on Amazon</a>
-      </p>
+      </div>
       <ol class="tracks">
         <li>The Light Below</li><li>Lion-Faced</li><li>Far-Off Dwelling</li>
         <li>Thirteen Times</li><li>In Two Keys</li><li>Late</li>
@@ -111,48 +112,88 @@
   </div>
 </section>
 
-<section id="source">
-  <p class="kicker">The Source</p>
-  <h2>Where This Comes From</h2>
-  <p class="prose">The Pistis Sophia is a Coptic manuscript bound in the Askew Codex and held
-  in the British Library. It is not a lost book. It has simply been left to the specialists
-  for two hundred years, read in translations that keep the reader at arm's length.</p>
+<!-- COLORING -->
+<section id="coloring" class="cat">
+  <div class="cathead">
+    <p class="kicker">Three &middot; Coloring Books</p>
+    <h2>Line Art From the Same Text</h2>
+    <p class="catsub">Five volumes, thirty drawings each. Nearly finished.</p>
+  </div>
+  <div class="cards">
+    <div class="card soonc"><span class="rom">I</span><p>Book One</p></div>
+    <div class="card soonc"><span class="rom">II</span><p>Book Two</p></div>
+    <div class="card soonc"><span class="rom">III</span><p>Book Three</p></div>
+    <div class="card soonc"><span class="rom">IV</span><p>Book Four</p></div>
+    <div class="card soonc"><span class="rom">V</span><p>Book Five</p></div>
+  </div>
+</section>
+
+<!-- DAILY -->
+<section id="daily" class="cat alt">
+  <div class="cathead">
+    <p class="kicker">Four &middot; Daily Readings</p>
+    <h2>A Reading Every Morning</h2>
+    <p class="catsub">One saying from the Gospel of Thomas, or a chapter of the
+    Pistis Sophia, read aloud. Free.</p>
+  </div>
+  <div class="cards two">
+    <div class="card">
+      <h3>The Gospel of Thomas</h3>
+      <p>One hundred and fourteen sayings, read one at a time, with what the
+      manuscript actually carries and what it does not.</p>
+      <span class="tag">Ninety readings recorded</span>
+    </div>
+    <div class="card">
+      <h3>The Pistis Sophia</h3>
+      <p>The chapters themselves, read in order, unhurried.</p>
+      <span class="tag">In progress</span>
+    </div>
+  </div>
+  <p class="center"><span class="tag big">Email sign-up opening shortly</span></p>
+</section>
+
+<!-- LISTEN -->
+<section id="listen" class="cat">
+  <div class="cathead">
+    <p class="kicker">Five &middot; Listen</p>
+    <h2>Apocrypha &amp; Octopuses</h2>
+    <p class="catsub">The readings, as they are published.</p>
+  </div>
+  <p class="center">
+    <a class="btn solid" href="https://www.youtube.com/@apocryphaandoctopuses">Watch on YouTube</a>
+  </p>
+</section>
+
+<section class="cat alt source">
+  <div class="cathead">
+    <p class="kicker">The Source</p>
+    <h2>Where This Comes From</h2>
+  </div>
+  <p class="prose">The Pistis Sophia is a Coptic manuscript bound in the Askew Codex,
+  held in the British Library. It is not a lost book. It has simply been left to the
+  specialists for two hundred years, read in translations that keep the reader at arm's length.</p>
   <p class="prose">These books stay with her. The falling, the long dark, the thirteen
   repentances, and the return that is not quite a homecoming.</p>
-</section>
-
-<section id="coloring" class="band">
-  <p class="kicker">Coming</p>
-  <h2>The Coloring Books</h2>
-  <p class="prose center">Five volumes of line art drawn from the same text.</p>
-</section>
-
-<section id="daily">
-  <p class="kicker">Every Morning</p>
-  <h2>A Reading, Read Aloud</h2>
-  <p class="prose center">One saying from the Gospel of Thomas, or a chapter of the
-  Pistis Sophia, read aloud and sent each morning. Free.</p>
-  <p class="prose center soon">Sign-up opening shortly.</p>
-  <p class="prose center">
-    <a class="btn" href="https://www.youtube.com/@apocryphaandoctopuses">Apocrypha &amp; Octopuses on YouTube</a>
-  </p>
 </section>
 
 </main>
 
 <footer>
-  <div class="orn dark"><span></span><i></i><span></span></div>
+  <div class="orn"><span></span><i></i><span></span></div>
   <p>&copy; 2026 Sherry Allen &middot; All rights reserved</p>
 </footer>
 
 <script>
 (function(){
   var b=document.getElementById('playbtn'), a=document.getElementById('track');
-  b.addEventListener('click', function(){
-    if(a.paused){ a.play(); b.classList.add('on'); }
-    else { a.pause(); b.classList.remove('on'); }
+  b.addEventListener('click',function(){
+    if(a.paused){a.play();b.classList.add('on');}else{a.pause();b.classList.remove('on');}
   });
-  a.addEventListener('ended', function(){ b.classList.remove('on'); });
+  a.addEventListener('ended',function(){b.classList.remove('on');});
+  var n=document.getElementById('nav');
+  addEventListener('scroll',function(){
+    n.classList.toggle('stuck', scrollY > window.innerHeight*0.75);
+  },{passive:true});
 })();
 </script>
 </body>
