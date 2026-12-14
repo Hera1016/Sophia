@@ -152,3 +152,6 @@ footer{text-align:center; padding:3rem 1rem 3.5rem; color:var(--dim);
 .iconbtn svg{width:21px; height:21px; fill:currentColor; flex:0 0 auto}
 .iconbtn.spotify:hover{background:#1DB954; border-color:#1DB954; color:#07130b}
 .iconbtn.amazon:hover{background:#FF9900; border-color:#FF9900; color:#1a1205}
+
+.price{margin:0 0 .6rem !important; font-family:'Jost',sans-serif; font-size:.78rem;
+  letter-spacing:.11em; color:var(--gold) !important; text-transform:uppercase}
