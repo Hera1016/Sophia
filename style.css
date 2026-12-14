@@ -247,3 +247,20 @@ body.reading{background:#0d0c10}
   color:var(--gold); font-family:'Jost',sans-serif; font-size:.72rem; letter-spacing:.1em;
   top:.78rem}
 .iconrow.center{justify-content:center}
+
+/* album cover: lift it off the black */
+.albumcenter .cover{
+  border:1px solid rgba(230,191,114,.55);
+  outline:1px solid rgba(230,191,114,.16);
+  outline-offset:6px;
+  box-shadow:0 0 0 7px rgba(10,10,12,.9),
+             0 0 34px rgba(230,191,114,.20),
+             0 24px 54px rgba(0,0,0,.75);
+  transition:.35s;
+}
+.albumcenter .cover:hover{
+  border-color:var(--gold2);
+  box-shadow:0 0 0 7px rgba(10,10,12,.9),
+             0 0 46px rgba(230,191,114,.34),
+             0 26px 60px rgba(0,0,0,.8);
+}
