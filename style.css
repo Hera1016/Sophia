@@ -267,3 +267,25 @@ body.reading{background:#0d0c10}
              0 0 46px rgba(230,191,114,.34),
              0 26px 60px rgba(0,0,0,.8);
 }
+
+/* album cover frame — make it actually read */
+.coverwrap{
+  padding:14px !important;
+  background:linear-gradient(145deg,#f3d79b 0%, #c79a44 28%, #8a6520 52%, #e6bf72 78%, #f6e3b4 100%) !important;
+  border:0 !important;
+  border-radius:4px !important;
+  box-shadow:0 0 0 1px rgba(0,0,0,.6),
+             0 0 46px rgba(230,191,114,.42),
+             0 26px 60px rgba(0,0,0,.8) !important;
+}
+.albumcenter .cover{
+  border:3px solid #0a0a0c !important;
+  outline:none !important;
+  box-shadow:none !important;
+  width:280px !important; height:280px !important;
+}
+.coverwrap:hover{
+  box-shadow:0 0 0 1px rgba(0,0,0,.6),
+             0 0 70px rgba(230,191,114,.6),
+             0 28px 66px rgba(0,0,0,.85) !important;
+}
